@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08090d" />
+  <meta name="description" content="Techfest 2026 — Explore the future through technology, innovation and immersive experiences." />
+  <title>TECHFEST 2026 — Beyond the Ordinary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="scroll-progress"><span></span></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Techfest home"><span class="brand-mark">TF</span><span>TECHFEST<small> IIT BOMBAY · 2026</small></span></a>
+    <nav id="nav">
+      <a href="#experience">Experience</a><a href="#workshops">Workshops</a><a href="#arena">The Arena</a><a href="#visit">Visit</a>
+    </nav>
+    <a class="nav-cta" href="#workshops">Explore <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <canvas id="universe"></canvas>
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i> ASIA'S LARGEST SCIENCE & TECHNOLOGY FESTIVAL</p>
+        <h1>BEYOND<br><em>THE</em> <span>ORDINARY.</span></h1>
+        <p class="hero-sub">Where imagination becomes engineering.<br>Where tomorrow gets built today.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#experience">Enter the experience <b>↗</b></a><a class="text-link" href="#workshops">Discover workshops <span>↓</span></a></div>
+      </div>
+      <div class="hero-side-note">16—18 DECEMBER 2026 <span>·</span> IIT BOMBAY, MUMBAI</div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><div class="scroll-line"></div><span>01 / 04</span></div>
+      <div class="orbit-label label-one">IDEAS IN MOTION</div><div class="orbit-label label-two">BUILD THE FUTURE</div>
+    </section>
+
+    <section class="intro section-pad" id="experience">
+      <div class="section-kicker"><span>01</span> THE EXPERIENCE</div>
+      <div class="intro-layout">
+        <h2>NOT JUST A<br>FESTIVAL. A <span class="outline">LAUNCHPAD.</span></h2>
+        <div class="intro-text"><p class="big-copy">Three days. Limitless possibilities. One place where creators, coders, dreamers and doers collide.</p><p>Step into a living playground of technology — explore bold ideas, meet brilliant minds, and get hands-on with the tools shaping our world.</p><a class="arrow-link" href="#arena">Explore the universe <span>↗</span></a></div>
+      </div>
+      <div class="stats">
+        <div><strong data-count="3">0</strong><span>DAYS OF DISCOVERY</span></div>
+        <div><strong data-count="25">0</strong><span>WORKSHOP DOMAINS</span></div>
+        <div><strong data-count="100">0</strong><span>WAYS TO CREATE</span></div>
+        <div><strong>∞</strong><span>IDEAS TO UNLOCK</span></div>
+      </div>
+    </section>
+
+    <section class="workshops section-pad" id="workshops">
+      <div class="section-kicker"><span>02</span> GET HANDS-ON</div>
+      <div class="section-heading"><h2>LEARN IT.<br><span>BUILD IT.</span></h2><p>Pick a field. Get your hands dirty.<br>Leave with a new superpower.</p></div>
+      <div class="workshop-grid">
+        <article class="work-card featured"><div class="card-number">01 / AI</div><div class="card-art art-ai"><div class="ai-core"></div><span>NEURAL<br>NETWORK</span></div><div class="card-info"><h3>ARTIFICIAL INTELLIGENCE</h3><p>Deep learning, GenAI, RAG and agentic workflows.</p><a href="#visit">Explore domain ↗</a></div></article>
+        <article class="work-card"><div class="card-number">02 / BUILD</div><div class="card-art art-code"><div class="code-window"><i></i><i></i><i></i><b>&lt;/&gt;</b></div></div><div class="card-info"><h3>FULL STACK DEVELOPMENT</h3><p>Build and deploy complete web experiences.</p><a href="#visit">Explore domain ↗</a></div></article>
+        <article class="work-card"><div class="card-number">03 / ROBOTICS</div><div class="card-art art-robot"><div class="robot-eye"></div><div class="robot-ring"></div></div><div class="card-info"><h3>ROBOTICS & IoT</h3><p>Connect sensors, machines and the physical world.</p><a href="#visit">Explore domain ↗</a></div></article>
+        <article class="work-card"><div class="card-number">04 / SECURITY</div><div class="card-art art-cyber"><div class="cyber-shield">⌑</div><span>SECURE THE<br>UNKNOWN</span></div><div class="card-info"><h3>CYBERSECURITY</h3><p>Think like an attacker. Build like a defender.</p><a href="#visit">Explore domain ↗</a></div></article>
+        <article class="work-card"><div class="card-number">05 / DATA</div><div class="card-art art-data"><div class="data-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="card-info"><h3>DATA SCIENCE & ML</h3><p>Turn raw information into intelligent decisions.</p><a href="#visit">Explore domain ↗</a></div></article>
+        <article class="work-card"><div class="card-number">06 / DESIGN</div><div class="card-art art-design"><div class="design-cube"></div><div class="design-orb"></div></div><div class="card-info"><h3>UI/UX & PRODUCT</h3><p>Design intuitive products people love to use.</p><a href="#visit">Explore domain ↗</a></div></article>
+      </div>
+      <p class="workshop-footnote">PLUS: CLOUD COMPUTING · LLMs · PROMPT ENGINEERING · EVs · AUTOCAD · ENTREPRENEURSHIP</p>
+    </section>
+
+    <section class="arena section-pad" id="arena">
+      <div class="section-kicker"><span>03</span> ENTER THE ARENA</div>
+      <div class="arena-content"><div><h2>MAKE<br>WAVES.<br><span>MAKE</span><br>HISTORY.</h2><p>Challenge what exists. Prototype what doesn't. Find your people and turn a wild idea into something real.</p><a class="button button-outline" href="#visit">Your next chapter <b>↗</b></a></div><div class="arena-visual"><div class="arena-ring ring-a"></div><div class="arena-ring ring-b"></div><div class="arena-ring ring-c"></div><div class="arena-cube"><span>TF</span></div><div class="arena-caption">FUTURE / IN PROGRESS</div></div></div>
+    </section>
+
+    <section class="visit section-pad" id="visit">
+      <div class="section-kicker"><span>04</span> YOUR MOVE</div>
+      <div class="visit-panel"><div class="visit-glow"></div><p class="eyebrow"><i></i> THE FUTURE IS CALLING</p><h2>SEE YOU<br><span>AT TECHFEST.</span></h2><div class="visit-bottom"><div><strong>16—18 DECEMBER 2026</strong><span>INDIAN INSTITUTE OF TECHNOLOGY BOMBAY · MUMBAI</span></div><a class="button button-primary" href="https://techfest.org/" target="_blank" rel="noreferrer">Visit official website <b>↗</b></a></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">TF</span><span>TECHFEST<small>IIT BOMBAY · 2026</small></span></a><p>ENGINEER THE IMPOSSIBLE.</p><a href="#home">BACK TO TOP ↑</a><small>Concept website · Unofficial student-created experience</small></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
